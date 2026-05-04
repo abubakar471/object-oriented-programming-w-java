@@ -1,0 +1,9 @@
+{
+    "java.project.sourceAndReferenceFolders": [
+        "1.class-or-objects-basics",
+        "2.class-methods",
+        "3.class-challenge",
+        "4.constructors"
+    ],
+    "java.configuration.updateBuildConfiguration": "interactive"
+}
